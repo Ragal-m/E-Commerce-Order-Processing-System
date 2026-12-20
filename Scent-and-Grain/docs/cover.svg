@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<title>Scent &amp; Grain | E-Commerce Order Processing System</title>
+<rect width="1200" height="250" rx="16" fill="#432031"/>
+<g fill="none" stroke="#dfb98b" stroke-width="2">
+<path d="M50 50h70m-70 150h70M1080 50h70m-70 150h70"/>
+<g transform="translate(148 43)">
+<rect x="20" y="49" width="100" height="112" rx="20"/><rect x="30" y="60" width="80" height="91" rx="13"/>
+<rect x="48" y="3" width="44" height="29" rx="5"/><path d="M55 32v17m30-17v17M48 16h44M30 92h80M30 121h80M53 106h34"/>
+</g>
+<g transform="translate(918 67) rotate(-7 74 60)">
+<rect x="0" y="12" width="148" height="99" rx="10"/><path d="M9 12L125 0q9-1 9 12M8 32h132M8 51h132"/>
+<rect x="8" y="20" width="132" height="83" rx="5" stroke-dasharray="3 4" stroke-width="1.3"/>
+<path d="M61 77l13-11 13 11-13 11z"/>
+</g></g>
+<g text-anchor="middle">
+<text x="600" y="130" fill="#fff9ed" font-family="Georgia,serif" font-size="87">Scent <tspan font-style="italic" fill="#edca9f">&amp; Grain</tspan></text>
+<text x="600" y="180" fill="#f4decd" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">E-COMMERCE ORDER PROCESSING SYSTEM</text>
+</g></svg>
